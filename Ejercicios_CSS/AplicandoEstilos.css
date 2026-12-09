@@ -84,6 +84,11 @@ font-family:'Times New Roman';
 
 }
 
+.subbloque3:hover {
+color:aqua;
+font-weight: bold;
+}
+
 #ex1 {
 background-color: rgb(202, 11, 39);
 }
