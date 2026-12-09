@@ -1,0 +1,31 @@
+div{
+
+background-color: rgb(255, 72, 0);
+color: yellow;
+text-align: center;
+}
+
+.fondo-verde{
+
+background-color: green;
+color: white;
+
+}
+
+.altura-anchura{
+width: 100px;
+height: 100px;
+}
+
+p:hover {
+background-color: blue;
+color:black;
+height: 50px;
+width: 50px;
+
+}
+
+.fondo-verde:hover{
+    background-color: purple;
+    color:aquamarine;
+}

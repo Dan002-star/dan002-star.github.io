@@ -1,0 +1,34 @@
+div {
+margin: 10px;       
+display: flex;
+width: 200px;
+height: 200px;
+}
+
+.div1 {
+background-image: url("https://static.vecteezy.com/system/resources/thumbnails/082/183/127/small/elegant-blue-and-purple-betta-splendens-siamese-fighting-fish-isolated-on-transparent-background-free-png.png");
+background-position: center;
+background-size: 50px;
+border: 2px solid red;
+background-repeat: no-repeat;
+}
+
+.div2 {
+background-image: url("https://static.vecteezy.com/system/resources/thumbnails/082/183/127/small/elegant-blue-and-purple-betta-splendens-siamese-fighting-fish-isolated-on-transparent-background-free-png.png");
+background-position: bottom left;
+background-size: 50px;
+border-top: none;
+border: 2px solid blue;
+background-repeat: repeat-x;
+
+}
+
+.div3 {
+background-image: url("https://static.vecteezy.com/system/resources/thumbnails/082/183/127/small/elegant-blue-and-purple-betta-splendens-siamese-fighting-fish-isolated-on-transparent-background-free-png.png");
+background-position: top right;
+background-size: 50px;
+border-top: none;
+border: 2px solid green;
+background-repeat: repeat-y;
+
+}
