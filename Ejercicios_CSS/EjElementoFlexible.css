@@ -1,0 +1,37 @@
+.container1 {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start; 
+}
+
+.container2 {
+  display: flex;
+  align-items: center; 
+  justify-content: flex-end;
+}
+
+.container3 {
+  display: flex;
+  align-items: center; 
+  justify-content: center;
+}
+
+.container4 {
+  display: flex;
+  align-items: center; 
+  justify-content: space-between;
+}
+
+.container5 {
+  display: flex;
+  align-items: center; 
+  justify-content: space-around;
+}
+
+.item{
+border: 1px solid rgb(26, 216, 51);
+padding: 10px;
+
+
+}
+ 

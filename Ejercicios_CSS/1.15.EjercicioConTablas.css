@@ -1,0 +1,23 @@
+#t2 {
+border: 1px solid black;
+width: 50%;
+padding: 10px;
+}
+
+#r2 {
+border: 1px solid black;
+padding: 10px;
+width: 50%;
+
+
+}
+
+
+
+div {
+border: 1px solid black;
+
+width: 50%;
+padding: 4px;
+display: flex;
+}
